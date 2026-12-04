@@ -183,4 +183,4 @@ awards:
 
 I am a French physics student, captivated by the dynamic interplay between science and the world. Currently pursuing my academic journey at the University of Grenoble Alpes, as a PhD student.
 
-My primary fascination lies in the captivating domains of cosmology and particle physics. Exploring these fields opens up diverse and enchanting avenues to comprehend our universe, presenting an exhilarating opportunity to study its awe-inspiring scales.
+My research exploits deep photometric surveys, from Euclid to the Vera C. Rubin Observatory's LSST, to uncover stellar streams: faint ribbons of stars, torn from globular clusters and dwarf galaxies, that stretch across several degrees on the sky. Because these fragile structures respond to every gravitational perturbation along their path, they offer a unique window onto the nature of dark matter.
